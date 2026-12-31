@@ -100,3 +100,14 @@ W6 uses Manrope 800 with optical spacing. The credit uses Geist 400. Outlines de
 ### Phase 03 · Round 01 · Visual direction review
 
 The owner resumed Phase 03 with the original F1, W6 and Jade. Compare Swiss Precision, Creative Collection and Geometric Continuity with the same campaign line, color references and BerryUIKI credit. Evaluate hierarchy, media fidelity, typography, graphics and light/dark presentation. Preserve the separation of symbol and wordmark. No direction, interface token set or release is approved by this step.
+
+### Phase 03 · Round 01 · Owner approval
+
+H is the everyday visual language. C leads campaigns. Use Swiss Precision (55%) for structure, Creative Collection (25%) for editorial imagery and Geometric Continuity (20%) for recognition. These weights guide judgment across the system. They do not prescribe canvas area or require every treatment on every surface.
+
+- Keep media on neutral backgrounds and preserve original colors. Use the Swiss grid, left-aligned hierarchy, generous whitespace and editorial sequencing for everyday materials.
+- Use large Jade fields and F1 macro crops in campaigns. Develop Module Sequence as the product-specific extension and Continuous Contour as a family treatment. Use one treatment per surface. Crop supporting graphics only.
+- Keep F1 and W6 separate. Credit BerryUIKI. Use Manrope for display (700–740), Geist for headings (550–650) and body (400–500), and Geist Mono for data (400–500). Use system CJK fallback with natural tracking.
+- Preserve Jade #008C78, Deep Jade #053F42 and the shared neutral foundation. Evaluate dark-theme tints, semantic roles and contrast in Round 02 before adopting tokens.
+
+A alone was too uniform for editorial use. B depends on strong source media. C would compete with artwork in routine browsing. No application migration or release is included.
