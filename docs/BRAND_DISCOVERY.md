@@ -15,9 +15,21 @@ Omera is a separately installable, local-first creative asset manager and prompt
 
 **Creative Continuity** is the strategic idea. A creator can find a previous result, recover its context and use it in the next iteration. Order and memory support this outcome. Neither was selected as the primary idea. The concept is not an approved tagline or a promise of live cross-app integration.
 
-## Pending owner review
+## Round 02 · Owner decisions
 
-The owner prefers **Omera by Cuevell**. Compare it with **Cuevell Omera** in the launcher, title bar, About view and companion card before deciding. Both remain candidates. Symbol, accent, migration scope and release approval remain open. Do not reuse legacy artwork.
+The owner approved **Omera by Cuevell** after reviewing both naming orders in light and dark launcher, title bar, About and companion card studies. The studies used neutral placeholders. This decision covers naming only.
+
+1. **Omera** for everyday product identification.
+2. **Omera by Cuevell** for first contact and endorsement.
+3. **Cuevell / Omera** for equal joint presentation.
+
+**Cuevell Omera** would group a suite under one name. It was set aside because the independently installed product needs a clear name of its own.
+
+The owner chose **Build on what you create.** as the promise direction. It connects past results to future work more directly than “Your work, within reach.” (retrieval) or “Keep every idea in play.” (exploration). Final campaign copy remains open.
+
+Approved pillars are **Precision, Ownership, Discovery and Continuity**. Approved visual balances are rational/emotional 75/25, still/dynamic 70/30, geometric/organic 80/20, restrained/expressive 75/25, precise/approachable 65/35 and classic/futuristic 60/40.
+
+Phase 01 is complete. Discuss geometry before drawing. Symbol, wordmark artwork, small-icon distinction, accent, migration scope and release approval remain open. Exclude legacy artwork.
 
 ## Sources and boundaries
 
