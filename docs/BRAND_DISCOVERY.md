@@ -119,3 +119,9 @@ The owner approved the [color system](COLOR.md), including neutral everyday acti
 ### Phase 03 · Round 03 · Typography approval
 
 The owner approved C (Balance) for typography. Allow the whitespace of B for curated collections. Preserve the independent W6 artwork. See [typography](TYPOGRAPHY.md) for the approved roles. Graphic language is the next review.
+
+### Phase 03 · Round 04 · Graphic language decision
+
+The owner approved Macro Crop (A) as the lead campaign graphic and restricted Continuous Contour (C) to occasional large editorial or family compositions. Use only one treatment per surface. Keep the official symbol intact. Crop only supporting artwork.
+
+Module Sequence (B) remains in refinement. Compare spacing, rhythm, monochrome and placement alongside media. Check for unintended quotation marks and motion cues before selecting a production variant.
