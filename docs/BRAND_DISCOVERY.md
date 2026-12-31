@@ -42,3 +42,7 @@ Phase 01 is complete. Discuss geometry before drawing. Symbol, wordmark artwork,
 Aim for an immediately readable O with room for a distinctive abstract symbol (70/30 as a creative guide). Start with superellipses and two main shapes. Compare circular and rounded-square alternatives. Prioritize Continuum (A), Collection (B) and their combination (AB).
 
 The private monochrome review covers A × 3, B × 3, Frame × 2, Layers × 1, Orbit × 1 and AB × 2. Compare with Cuevell at equal height and test 16, 20, 24, 32, 48, 64 and 128 px in both themes. No mark has been selected. Keep study artwork out of the public repository pending owner review.
+
+## Phase 01.5 · Naming review
+
+The owner reopened naming after the first O studies. Keep Omera as the benchmark and retain the three naming levels. Explore M-led names and other names that fit Cuevell. Pause symbol development while comparing pronunciation, distinctiveness, product fit, public conflicts and transition costs. Keep the shortlist private. No rename, reservation or technical migration is authorized by this review.
