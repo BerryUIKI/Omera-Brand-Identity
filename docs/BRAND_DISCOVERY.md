@@ -36,3 +36,9 @@ Phase 01 is complete. Discuss geometry before drawing. Symbol, wordmark artwork,
 - [Identity brief](https://github.com/BerryUIKI/Omera-Brand-Identity/issues/1) and the owner's first discovery review.
 - [Cuevell v1.0.0](https://github.com/BerryUIKI/Cuevell-Brand-Identity/tree/2acc8d5) defines the visual baseline. The [product study](https://github.com/BerryUIKI/Cuevell-Brand-Identity/tree/0b54e0c) is exploratory. The repository uses MIT and bundled fonts carry separate OFL notices. No assets are distributed here.
 - [Omera product baseline](https://github.com/BerryUIKI/Omera/tree/f6fa81e), [integration research](https://github.com/BerryUIKI/Omera/issues/574) and [migration scope](https://github.com/BerryUIKI/Omera/issues/575). Preserve local ownership, offline operation and explicit permissions.
+
+## Phase 02 · Round 01 · Owner decisions
+
+Aim for an immediately readable O with room for a distinctive abstract symbol (70/30 as a creative guide). Start with superellipses and two main shapes. Compare circular and rounded-square alternatives. Prioritize Continuum (A), Collection (B) and their combination (AB).
+
+The private monochrome review covers A × 3, B × 3, Frame × 2, Layers × 1, Orbit × 1 and AB × 2. Compare with Cuevell at equal height and test 16, 20, 24, 32, 48, 64 and 128 px in both themes. No mark has been selected. Keep study artwork out of the public repository pending owner review.
