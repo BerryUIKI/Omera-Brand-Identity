@@ -82,3 +82,9 @@ The owner shortlisted Round 06 study 01 (Corner) and retained the original Round
 ### Phase 02 · Round 08 · Facet and Corner refinement
 
 The owner favors Round 07 A (Facet). Preserve A, Round 06 Corner and the original Round 05 Inset as controls. Compare the 45° inner edge with softer transitions and test the detached module at small sizes. Inspect possible wrong-category readings without the wordmark. No final selection or application change follows from this preference.
+
+### Phase 02 · Round 09 · Separate symbol and lettering
+
+The owner retained F1 as an independent symbol. Its O-like silhouette next to the name can read as a doubled initial. Do not attach it to the wordmark or use it in place of the initial. Preserve Jade. Retire the W2 cut corners from current lettering. Use a natural upright O and a double-storey a.
+
+Compare classic, compact and family typography with priority on the Manrope method from Cuevell v1.0.0 (2acc8d5). No wordmark has been selected. Small-size cut approval, final endorsement settings and publication remain open.
