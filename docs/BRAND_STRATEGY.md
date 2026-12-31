@@ -30,10 +30,12 @@ Professional utility takes priority. Make collecting and exploring enjoyable thr
 | Level | Approved form | Placements |
 | --- | --- | --- |
 | Product | Omera | Launcher, Dock, taskbar, title bar, store listing and repository name |
-| Endorsement | Omera by Cuevell | Website introduction, About, splash, installer and product introduction |
+| Creator credit | Omera by BerryUIKI | Website introduction, About, splash, installer and product introduction |
 | Joint presentation | Cuevell / Omera | Joint announcements, ecosystem overviews and shared workflow explanations |
 
-Keep Omera dominant in the endorsement. Give both names equal prominence in joint presentations. The slash denotes the textual pairing. Final spacing, lettering and artwork remain open. Naming does not change identifiers, data locations, licensing or account requirements.
+Keep Omera dominant and BerryUIKI secondary in the credit. Cuevell is the strategic parent and design reference. Pair the names only when discussing both products. Use the slash only for joint presentation. Naming does not change identifiers, data locations, licensing or account requirements.
+
+Use W6 alone in navigation. Place the original Jade F1 in a separate promotional region. The footer may carry the BerryUIKI credit. Do not attach F1 to W6 or replace the initial O.
 
 ## Personality and visual direction
 
@@ -59,5 +61,5 @@ Develop a distinct Omera silhouette and negative space. A color change alone can
 ## Review gates
 
 1. Discuss concept and geometry with the owner before drawing. Then compare monochrome silhouettes beside Cuevell at 16, 24 and 32 px in both themes. Check the O against zero and avoid confusion with the parent C.
-2. Review lettering, endorsement hierarchy, two-color and single-ink variants. Agree on accent and migration scope before producing final assets.
+2. Review lettering, creator credit, two-color and single-ink variants. Agree on accent and migration scope before producing final assets.
 3. Document provenance, font notices, an asset manifest and a rollout checklist. Verify platform exports, high DPI and localized placements. Obtain explicit owner approval before release. Client implementation and protocol work remain separate.
