@@ -115,3 +115,7 @@ A alone was too uniform for editorial use. B depends on strong source media. C w
 ### Phase 03 · Round 02 · Color approval
 
 The owner approved the [color system](COLOR.md), including neutral everyday actions (color option C), priority Jade actions (option B), and Jade 300 on Jade 900 for campaigns. These option letters apply only to color. The visual directions remain H for everyday use and C for campaigns. Typography specimens are next.
+
+### Phase 03 · Round 03 · Typography approval
+
+The owner approved C (Balance) for typography. Allow the whitespace of B for curated collections. Preserve the independent W6 artwork. See [typography](TYPOGRAPHY.md) for the approved roles. Graphic language is the next review.
