@@ -1,0 +1,76 @@
+/* Omera Phase 03 colors. Opaque sRGB. Scope with data-omera-theme. */
+:root {
+  --omera-jade-50: #F0FCF8;
+  --omera-jade-100: #D7F7EE;
+  --omera-jade-200: #A6F0DD;
+  --omera-jade-300: #65E1C5;
+  --omera-jade-400: #36C5AB;
+  --omera-jade-500: #1FA897;
+  --omera-jade-600: #008C78;
+  --omera-jade-700: #006F60;
+  --omera-jade-800: #00564F;
+  --omera-jade-900: #053F42;
+  --omera-jade-950: #03292C;
+}
+:root {
+  --omera-brand-jade: #008C78;
+  --omera-brand-deep: #053F42;
+  --omera-brand-ink: #111111;
+  --omera-brand-white: #FFFFFF;
+}
+:root, [data-omera-theme="light"] {
+  --omera-canvas: #FAFAFA;
+  --omera-surface: #FFFFFF;
+  --omera-raised: #F4F4F4;
+  --omera-text: #141414;
+  --omera-secondary: #666666;
+  --omera-divider: #DEDEDE;
+  --omera-boundary: #797979;
+  --omera-primary: #111111;
+  --omera-primary-hover: #282828;
+  --omera-primary-pressed: #393939;
+  --omera-on-primary: #FFFFFF;
+  --omera-link: #006F60;
+  --omera-link-hover: #00564F;
+  --omera-link-pressed: #053F42;
+  --omera-focus: #006F60;
+  --omera-selected: #D7F7EE;
+  --omera-selected-edge: #006F60;
+  --omera-selected-text: #053F42;
+  --omera-accent: #006F60;
+  --omera-accent-hover: #00564F;
+  --omera-accent-pressed: #053F42;
+  --omera-on-accent: #FFFFFF;
+  --omera-success: #36691F;
+  --omera-warning: #8B5000;
+  --omera-error: #B32B39;
+  --omera-info: #2858AF;
+}
+[data-omera-theme="dark"] {
+  --omera-canvas: #111111;
+  --omera-surface: #191919;
+  --omera-raised: #242424;
+  --omera-text: #FAFAFA;
+  --omera-secondary: #AAAAAA;
+  --omera-divider: #333333;
+  --omera-boundary: #878787;
+  --omera-primary: #FAFAFA;
+  --omera-primary-hover: #E5E5E5;
+  --omera-primary-pressed: #D4D4D4;
+  --omera-on-primary: #111111;
+  --omera-link: #36C5AB;
+  --omera-link-hover: #65E1C5;
+  --omera-link-pressed: #A6F0DD;
+  --omera-focus: #65E1C5;
+  --omera-selected: #03292C;
+  --omera-selected-edge: #36C5AB;
+  --omera-selected-text: #A6F0DD;
+  --omera-accent: #36C5AB;
+  --omera-accent-hover: #65E1C5;
+  --omera-accent-pressed: #A6F0DD;
+  --omera-on-accent: #03292C;
+  --omera-success: #A4DC82;
+  --omera-warning: #FFC069;
+  --omera-error: #FF939C;
+  --omera-info: #95B9FF;
+}
