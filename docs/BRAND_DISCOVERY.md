@@ -125,3 +125,7 @@ The owner approved C (Balance) for typography. Allow the whitespace of B for cur
 The owner approved Macro Crop (A) as the lead campaign graphic and restricted Continuous Contour (C) to occasional large editorial or family compositions. Use only one treatment per surface. Keep the official symbol intact. Crop only supporting artwork.
 
 Module Sequence (B) remains in refinement. Compare spacing, rhythm, monochrome and placement alongside media. Check for unintended quotation marks and motion cues before selecting a production variant.
+
+### Phase 03 · Completion under delegated design direction
+
+Adopt B6 Triptych for curated layouts. B0–B3 suggested punctuation or movement. B4 and B5 suggested wrappers. B6 gives media a shared silhouette. Avoid small standalone rows that resemble pagination. The design lead selected the grid, icon treatments and application layouts under delegated direction. These are design judgments without audience testing. Public release awaits owner approval.
