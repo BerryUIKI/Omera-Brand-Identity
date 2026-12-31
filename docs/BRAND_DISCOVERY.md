@@ -78,3 +78,7 @@ The owner reaffirmed the Omera name and retained Round 05 study 02 (Inset) uncha
 ### Phase 02 · Round 07 · Corner and Inset
 
 The owner shortlisted Round 06 study 01 (Corner) and retained the original Round 05 study 02 (Inset). Preserve both as unmodified references. Explore additional options before selecting a symbol. Jade and W2 stay in place. Phase 03 remains paused.
+
+### Phase 02 · Round 08 · Facet and Corner refinement
+
+The owner favors Round 07 A (Facet). Preserve A, Round 06 Corner and the original Round 05 Inset as controls. Compare the 45° inner edge with softer transitions and test the detached module at small sizes. Inspect possible wrong-category readings without the wordmark. No final selection or application change follows from this preference.
