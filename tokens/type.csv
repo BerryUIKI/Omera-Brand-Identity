@@ -1,0 +1,14 @@
+role,family,weight,size_px,line_px,tracking_em,cjk_line_px
+display-xl,Manrope,720,104,108,-0.04,
+display-lg,Manrope,720,60,64,-0.04,
+display-md,Manrope,720,48,54,-0.035,
+heading-1,Geist,600,32,40,-0.03,
+heading-2,Geist,575,24,32,-0.02,
+heading-3,Geist,550,20,28,-0.01,
+body-lg,Geist,420,18,28,0,30
+body-md,Geist,420,16,25,0,27
+body-sm,Geist,420,14,22,0,24
+label,Geist,500,14,20,0,
+caption,Geist,450,13,20,0,
+data-md,Geist Mono,450,15,22,0,
+data-sm,Geist Mono,450,13,20,0,
