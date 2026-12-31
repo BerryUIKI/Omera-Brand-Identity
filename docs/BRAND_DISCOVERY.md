@@ -111,3 +111,7 @@ H is the everyday visual language. C leads campaigns. Use Swiss Precision (55%) 
 - Preserve Jade #008C78, Deep Jade #053F42 and the shared neutral foundation. Evaluate dark-theme tints, semantic roles and contrast in Round 02 before adopting tokens.
 
 A alone was too uniform for editorial use. B depends on strong source media. C would compete with artwork in routine browsing. No application migration or release is included.
+
+### Phase 03 · Round 02 · Color approval
+
+The owner approved the [color system](COLOR.md), including neutral everyday actions (color option C), priority Jade actions (option B), and Jade 300 on Jade 900 for campaigns. These option letters apply only to color. The visual directions remain H for everyday use and C for campaigns. Typography specimens are next.
