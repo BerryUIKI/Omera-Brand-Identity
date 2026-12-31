@@ -1,20 +1,21 @@
 # Omera by BerryUIKI
 
-Omera is a local-first creative asset manager and prompt studio.
+![Omera campaign](assets/applications/campaign.svg)
 
-- [Phase 01 · Brand strategy](docs/BRAND_STRATEGY.md)
-- [Discovery decisions and references](docs/BRAND_DISCOVERY.md)
+Omera is a local-first creative asset manager and prompt studio. This repository contains the independent Omera identity. Cuevell is the strategic parent. Use BerryUIKI for creator credits.
 
-## Phase 02 · Independent symbol and wordmark
+[Landscape guidelines](Omera-Brand-Identity-1.0.pdf) · [Offline HTML](guide/index.html) · [Handoff](docs/HANDOFF.md) · [Releases](https://github.com/BerryUIKI/Omera-Brand-Identity/releases)
 
-Use the original [Jade F1 symbol](assets/f1/) and [W6 wordmark](assets/w6/) in separate regions. Use [Omera by BerryUIKI](assets/credits/) where a creator credit is needed. Cuevell is the strategic parent and design reference only.
+## Choose artwork
 
-The [H2 marks](assets/marks/), [W2 lettering](assets/wordmarks/) and [horizontal signatures](assets/lockups/) are historical studies. Do not ship them. Phase 03 is in graphic language review.
+| Need | Master |
+| --- | --- |
+| Independent symbol | [F1](assets/f1/) in Jade, Night, Ink or Reverse |
+| Navigation or creator credit | [W6](assets/w6/) or [Omera by BerryUIKI](assets/credits/) |
+| Windows, macOS and profile | [Icon masters](assets/icons/) |
+| Editorial and campaign treatments | [Graphics](assets/graphics/) |
+| Splash, GitHub preview, social, campaign and family | [Applications](assets/applications/) |
 
-Jade uses #008C78 and #053F42 on light backgrounds. The dark study uses #65E1C5 and #1FA897. Use ink on light surfaces and reverse on dark surfaces for single-color reproduction. See the approved [color system](docs/COLOR.md) for interface roles.
+Keep F1 and W6 in separate regions. Use H for everyday materials and C for campaigns. [Strategy](docs/BRAND_STRATEGY.md) · [Color](docs/COLOR.md) · [Typography](docs/TYPOGRAPHY.md) · [Layout](docs/LAYOUT.md) · [Tokens](tokens/)
 
-## Phase 03 · Visual identity
-
-Use H for everyday editorial layouts and C for campaigns. See the [approved visual direction](docs/BRAND_DISCOVERY.md) for graphic treatments, typography and the 55/25/20 weighting.
-
-Use [Balance typography](docs/TYPOGRAPHY.md) and the [type scale](tokens/type.csv) for brand materials.
+The [decision record](docs/BRAND_DISCOVERY.md) preserves alternatives. The marks, wordmarks and lockups folders contain historical studies only. Exclude them from all distribution and product work.
