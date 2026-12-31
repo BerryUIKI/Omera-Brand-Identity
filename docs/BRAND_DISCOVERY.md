@@ -1,5 +1,7 @@
 # Omera brand discovery
 
+> Current credit: **Omera by BerryUIKI**. Round 10 supersedes all earlier attribution decisions.
+
 ## Round 01 · Owner decisions
 
 Omera is a separately installable, local-first creative asset manager and prompt studio in the Cuevell family. Cuevell is the AI-native creative workspace. The Omera name stays.
@@ -88,3 +90,9 @@ The owner favors Round 07 A (Facet). Preserve A, Round 06 Corner and the origina
 The owner retained F1 as an independent symbol. Its O-like silhouette next to the name can read as a doubled initial. Do not attach it to the wordmark or use it in place of the initial. Preserve Jade. Retire the W2 cut corners from current lettering. Use a natural upright O and a double-storey a.
 
 Compare classic, compact and family typography with priority on the Manrope method from Cuevell v1.0.0 (2acc8d5). No wordmark has been selected. Small-size cut approval, final endorsement settings and publication remain open.
+
+### Phase 02 · Round 10 · Original artwork and creator credit
+
+The owner selected the original F1 and W6 after the pixel studies. Keep them separate. Use W6 for navigation, Jade F1 in a distinct promotional area and **Omera by BerryUIKI** for the credit. Cuevell remains the strategic parent and visual reference only. Earlier Cuevell attribution is retired.
+
+W6 uses Manrope 800 with optical spacing. The credit uses Geist 400. Outlines derive from the font files in Cuevell v1.0.0 (2acc8d5). See the Manrope and Geist notices in the asset folders. No application changes or release are authorized by this decision.
