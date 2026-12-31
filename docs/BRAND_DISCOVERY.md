@@ -52,3 +52,7 @@ The owner reopened naming after the first O studies. Keep Omera as the benchmark
 Keep **Omera** and the **Omera by Cuevell** endorsement. The shortlisted alternatives offered too little improvement to justify a migration. Pause renaming and keep trademark review open. Establish family resemblance through shared design principles while preserving an independent name.
 
 Resume symbol exploration with M, combined O and M forms, and abstract geometry. Keep the first O studies as a comparison. No final mark or release has been approved.
+
+### Phase 02 · Round 03 · H2 selected for refinement
+
+The owner selected H2 (Chamfer), developed from M1b. Retain the opposing upper-left and lower-right cuts to echo Cuevell. Refine the diagonal join, standard and small optical masters, two-color treatments and custom Omera lettering. Compare them before locking the artwork. Color, lettering and release remain subject to owner review.
