@@ -64,3 +64,9 @@ The owner approved the H2 standard and optical marks, Jade and W2. Jade keeps th
 The requested optical pass preserved the O. On a 70-unit cap height, the m moved left 1 unit, e left 0.5 and a right 1.5. Lowering the e terminal by 1 unit opens its aperture. The wordmark spans 292.5 units and the horizontal signature spans 383.25.
 
 The [Phase 02 SVGs](../assets/) are original Omera drawings informed by Cuevell v1.0.0 (2acc8d5). They embed no fonts, legacy assets or parent artwork. Approval covers the design direction. Native icon testing, endorsement artwork, migration scope and release approval remain open.
+
+### Phase 02 · Round 05 · Reopen the symbol decision
+
+The owner identified a possible envelope reading in H2. The upright sides and central V can suggest a mail client at small sizes. This observation warrants exploration and has not been measured in a user study. This decision supersedes approval of the H2 symbol and its lockups. Preserve them as historical studies. Retain Jade, W2, the name and the endorsement hierarchy.
+
+Pause Phase 03 and set the explicit M aside. Use 40% letter recognition and 60% abstraction as creative guidance across the exploration. A candidate may omit letters entirely. Compare twelve private O, abstract, collection and animal studies. Inspect unlabeled silhouettes before color and lettering. Check mail, browser, cloud sync, camera, AI and asset-manager associations at small sizes alongside family resemblance. No replacement or release is approved.
