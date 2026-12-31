@@ -46,3 +46,9 @@ The private monochrome review covers A × 3, B × 3, Frame × 2, Layers × 1, Or
 ## Phase 01.5 · Naming review
 
 The owner reopened naming after the first O studies. Keep Omera as the benchmark and retain the three naming levels. Explore M-led names and other names that fit Cuevell. Pause symbol development while comparing pronunciation, distinctiveness, product fit, public conflicts and transition costs. Keep the shortlist private. No rename, reservation or technical migration is authorized by this review.
+
+### Owner decision · Retain Omera
+
+Keep **Omera** and the **Omera by Cuevell** endorsement. The shortlisted alternatives offered too little improvement to justify a migration. Pause renaming and keep trademark review open. Establish family resemblance through shared design principles while preserving an independent name.
+
+Resume symbol exploration with M, combined O and M forms, and abstract geometry. Keep the first O studies as a comparison. No final mark or release has been approved.
