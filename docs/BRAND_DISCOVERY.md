@@ -56,3 +56,11 @@ Resume symbol exploration with M, combined O and M forms, and abstract geometry.
 ### Phase 02 · Round 03 · H2 selected for refinement
 
 The owner selected H2 (Chamfer), developed from M1b. Retain the opposing upper-left and lower-right cuts to echo Cuevell. Refine the diagonal join, standard and small optical masters, two-color treatments and custom Omera lettering. Compare them before locking the artwork. Color, lettering and release remain subject to owner review.
+
+### Phase 02 · Round 04 · Owner approval
+
+The owner approved the H2 standard and optical marks, Jade and W2. Jade keeps the family cool while separating Omera from Cuevell blue. Iris was too close in hue and Ember too energetic for the intended tone. W2 echoes both opposing cuts in the O and retains the double-storey a. W1 lacked this link and W3 felt less formal.
+
+The requested optical pass preserved the O. On a 70-unit cap height, the m moved left 1 unit, e left 0.5 and a right 1.5. Lowering the e terminal by 1 unit opens its aperture. The wordmark spans 292.5 units and the horizontal signature spans 383.25.
+
+The [Phase 02 SVGs](../assets/) are original Omera drawings informed by Cuevell v1.0.0 (2acc8d5). They embed no fonts, legacy assets or parent artwork. Approval covers the design direction. Native icon testing, endorsement artwork, migration scope and release approval remain open.
