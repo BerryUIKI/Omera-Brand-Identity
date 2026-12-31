@@ -96,3 +96,7 @@ Compare classic, compact and family typography with priority on the Manrope meth
 The owner selected the original F1 and W6 after the pixel studies. Keep them separate. Use W6 for navigation, Jade F1 in a distinct promotional area and **Omera by BerryUIKI** for the credit. Cuevell remains the strategic parent and visual reference only. Earlier Cuevell attribution is retired.
 
 W6 uses Manrope 800 with optical spacing. The credit uses Geist 400. Outlines derive from the font files in Cuevell v1.0.0 (2acc8d5). See the Manrope and Geist notices in the asset folders. No application changes or release are authorized by this decision.
+
+### Phase 03 · Round 01 · Visual direction review
+
+The owner resumed Phase 03 with the original F1, W6 and Jade. Compare Swiss Precision, Creative Collection and Geometric Continuity with the same campaign line, color references and BerryUIKI credit. Evaluate hierarchy, media fidelity, typography, graphics and light/dark presentation. Preserve the separation of symbol and wordmark. No direction, interface token set or release is approved by this step.
