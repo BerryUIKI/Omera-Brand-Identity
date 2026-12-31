@@ -74,3 +74,7 @@ Pause Phase 03 and set the explicit M aside. Use 40% letter recognition and 60% 
 ### Phase 02 · Round 06 · Simplify the silhouette
 
 The owner reaffirmed the Omera name and retained Round 05 study 02 (Inset) unchanged as a fallback. Keep Jade and W2. Full animal silhouettes introduced too many competing details. Prioritize a pure O, a single curled tail gesture and an acorn cap over recognizable animal illustrations. Compare the unlabelled silhouette with Inset before viewing the family pairing. Watch for mail, browser, financial, pet-care and camera readings. The comparison is exploratory and does not select a new mark.
+
+### Phase 02 · Round 07 · Corner and Inset
+
+The owner shortlisted Round 06 study 01 (Corner) and retained the original Round 05 study 02 (Inset). Preserve both as unmodified references. Explore additional options before selecting a symbol. Jade and W2 stay in place. Phase 03 remains paused.
