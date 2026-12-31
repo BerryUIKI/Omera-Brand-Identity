@@ -70,3 +70,7 @@ The [Phase 02 SVGs](../assets/) are original Omera drawings informed by Cuevell 
 The owner identified a possible envelope reading in H2. The upright sides and central V can suggest a mail client at small sizes. This observation warrants exploration and has not been measured in a user study. This decision supersedes approval of the H2 symbol and its lockups. Preserve them as historical studies. Retain Jade, W2, the name and the endorsement hierarchy.
 
 Pause Phase 03 and set the explicit M aside. Use 40% letter recognition and 60% abstraction as creative guidance across the exploration. A candidate may omit letters entirely. Compare twelve private O, abstract, collection and animal studies. Inspect unlabeled silhouettes before color and lettering. Check mail, browser, cloud sync, camera, AI and asset-manager associations at small sizes alongside family resemblance. No replacement or release is approved.
+
+### Phase 02 · Round 06 · Simplify the silhouette
+
+The owner reaffirmed the Omera name and retained Round 05 study 02 (Inset) unchanged as a fallback. Keep Jade and W2. Full animal silhouettes introduced too many competing details. Prioritize a pure O, a single curled tail gesture and an acorn cap over recognizable animal illustrations. Compare the unlabelled silhouette with Inset before viewing the family pairing. Watch for mail, browser, financial, pet-care and camera readings. The comparison is exploratory and does not select a new mark.
