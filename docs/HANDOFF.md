@@ -4,7 +4,7 @@ Start with the landscape PDF. In the asset kit, manifest.json records the path, 
 
 ## Selection
 
-- Scale masters from assets/f1, w6 and credits. Minimum widths are 24, 88 and 240 CSS px respectively. Leave 20% of symbol width or 40% of lettering height as clear space. Use Ink or Reverse on flat backgrounds when contrast is uncertain.
+- Scale masters from assets/f1, w6 and credits. Minimum widths are 24, 88 and 240 CSS px respectively. The desktop toolbar alone uses a 68 px W6 exception. Leave 20% of symbol width or 40% of lettering height as clear space. Use Ink or Reverse on flat backgrounds when contrast is uncertain.
 - PNG names use pixel width. Application files include native and double resolution. Preserve aspect ratio. Use the 1280 × 640 GitHub preview, 1080 square social post and avatar with safe circular framing. The campaign line is example copy.
 - Use Omera.ico on Windows and Omera.icns on macOS. The 16–24 px Windows treatment uses reverse on deep Jade. The avatar is a separate source. Preview each icon against both themes before deployment.
 - Use splash-light or splash-dark at 1440 × 900. Preserve the full frame. Recompose on narrow screens. Use the joint composition only for family communications. Cuevell appears there as a typeset name.
