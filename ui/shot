@@ -1,0 +1,8 @@
+set -e
+python3 render.py
+for t in "$@"; do
+size=1600,1024
+if [ "$t" = 07 ];then size=960,640;fi
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --user-data-dir="$D/chrome-tmp" --disable-background-networking --window-size=$size --force-device-scale-factor=2 --screenshot="$D/proofs/$t.png" "file://$PWD/$t.html" 2>/dev/null
+sips -Z 1024 "$D/proofs/$t.png" --out "$D/$t.png" >/dev/null
+done

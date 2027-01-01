@@ -1,0 +1,11 @@
+theme,foreground,background,ratio
+dark,#101014,#12B5CB,7.681
+dark,#12B5CB,#18181D,7.158
+dark,#12B5CB,#0F0F13,7.739
+dark,#D9990F,#18181D,7.171
+dark,#D9990F,#0F0F13,7.754
+light,#FFFFFF,#0C6F7C,5.865
+light,#0C6F7C,#FFFFFF,5.865
+light,#0C6F7C,#F0F2F5,5.23
+light,#8A5F00,#FFFFFF,5.649
+light,#8A5F00,#F0F2F5,5.037

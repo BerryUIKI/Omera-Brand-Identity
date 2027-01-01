@@ -1,0 +1,39 @@
+{
+  "default": "classic-dark",
+  "toolbarWordmarkWidth": 68,
+  "unit": 4,
+  "tile": 236,
+  "denseTile": 200,
+  "nav": 222,
+  "rail": 80,
+  "inspector": 326,
+  "control": 34,
+  "focus": [
+    2,
+    3
+  ],
+  "themes": {
+    "classic-dark": {
+      "onAction": "#101014",
+      "action": "#12B5CB",
+      "value": "#D9990F",
+      "panel": "#18181D",
+      "canvas": "#0F0F13"
+    },
+    "classic-light": {
+      "onAction": "#FFFFFF",
+      "action": "#0C6F7C",
+      "value": "#8A5F00",
+      "panel": "#FFFFFF",
+      "canvas": "#F0F2F5"
+    },
+    "jade-dark": {
+      "tokens": "tokens/colors.json",
+      "section": "dark"
+    },
+    "jade-light": {
+      "tokens": "tokens/colors.json",
+      "section": "light"
+    }
+  }
+}
